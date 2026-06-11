@@ -1,7 +1,7 @@
 const express = require('express');
 const { exec } = require('child_process');
 const app = express();
-const PORT = 6000; // पूरी तरह से खाली और सुरक्षित पोर्ट
+const PORT = 8080; // पूरी तरह से खाली और सुरक्षित पोर्ट
 
 // रूट पाथ चेक करने के लिए (ताकि ब्राउज़र में टेस्ट हो सके)
 app.get('/', (req, res) => {
